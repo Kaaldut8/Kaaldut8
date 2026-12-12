@@ -2,18 +2,18 @@
 
 I'm **Raghav Maheshwari**, a B.Tech Computer Science graduate(2025).
 I'm passionate about Artificial Intelligence, Generative AI, and building intelligent systems that solve real-world problems.
-Currently exploring **Agentic AI, RAG, LLMs, Agentic AI and AI Engineering** — always learning, building, and improving.
+Currently exploring **Agentic AI, RAG, LLMs, Generative AI and AI Engineering** — always learning, building, and improving.
 This is my little corner of GitHub where I share projects, experiments, and things I'm working on.
 
 ---
 
 ## 💻 Tools & Tech
 
-- 🐍 Python, FastAPI
-- 🔗 LangChain, LangGraph
+- 🐍 Python, FastAPI, Pydantic
+- 🔗 LangChain, LangGraph, DeepEval
 - 📊 Machine Learning, Deep Learning
 - 🗄️ SQLite, PostgreSQL, Pinecone, ChromaDB
-- ☁️ AWS, Docker, Google Cloud
+- ☁️ AWS, Docker, Render
 - 🧠 Generative AI, Agentic AI
 
 ---
