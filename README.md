@@ -17,7 +17,7 @@ This is my little corner of GitHub where I share projects, experiments, and thin
 - 📊 Machine Learning, Deep Learning
 - 🗄️ SQLite, PostgreSQL, Pinecone, ChromaDB
 - ☁️ AWS, Docker, Google Cloud
-- 🧠 RAG, Generative AI, LLMs
+- 🧠 Generative AI, Agentic AI
 
 ---
 
