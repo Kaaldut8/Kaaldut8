@@ -1,11 +1,8 @@
 # Hey there 👋
 
 I'm **Raghav Maheshwari**, a B.Tech Computer Science graduate(2025).
-
 I'm passionate about Artificial Intelligence, Generative AI, and building intelligent systems that solve real-world problems.
-
-Currently exploring **Agentic AI, RAG, LLMs, and AI Engineering** — always learning, building, and improving.
-
+Currently exploring **Agentic AI, RAG, LLMs, Agentic AI and AI Engineering** — always learning, building, and improving.
 This is my little corner of GitHub where I share projects, experiments, and things I'm working on.
 
 ---
@@ -23,7 +20,6 @@ This is my little corner of GitHub where I share projects, experiments, and thin
 
 ## 👨‍💻 A Bit About Me
 
-- 🚀 Building AI projects like RAGBOT and DS-RAG-Chatbot
 - 🎓 B.Tech in Computer Science (2025)
 - 🧠 Exploring Agentic AI and intelligent applications
 - 🎯 Aspiring AI Engineer / Agentic AI Engineer
